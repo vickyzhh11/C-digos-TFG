@@ -1,8 +1,5 @@
-"""Comparacion exploratoria de longitud y entropia de consultas DNS.
+"""Comparativa longitud y entropia de consultas DNS"""
 
-Ejecutar desde la carpeta que contiene iodine_caracteristicas.csv y UNSW/.
-Dependencias: matplotlib, numpy.
-"""
 import csv
 from pathlib import Path
 import numpy as np
